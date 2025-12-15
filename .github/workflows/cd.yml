@@ -45,5 +45,5 @@ jobs:
         gcloud run deploy cancer-api \
         --image us-central1-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/prac-model/cancer-api \
         --region ${{ secrets.GCP_REGION }} \
-        --platform manged \
+        --platform managed \
         --allow-unauthenticated
